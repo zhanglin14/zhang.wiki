@@ -12,6 +12,11 @@
  判断季节
 
 请输入月份：
+
 2
+
 该月份为冬季
-{"error_code":0,"data":{"province":"黑龙江省","province_py":"AHL","city":"哈尔滨","city_py":"haerbin","city_id":"50953","post_code":"150000"}等
+
+{"error_code":0,"data":{"province":"黑龙江省","province_py":"AHL","city":"哈尔
+
+滨","city_py":"haerbin","city_id":"50953","post_code":"150000"}等
